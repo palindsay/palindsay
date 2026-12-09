@@ -16,7 +16,8 @@ I'm a highly experienced software engineering leader with a 25+ year track recor
 
 **Experience**
 
-* **CEO/President:** SWArtisan, LLC (Current)
+* **VP of Archtiecture:** McAfee, LLC (Current)
+* **CEO/President:** SWArtisan, LLC
 * **Director, Cloud Platform and Architecture:** Capital Group
 * **Technical Lead Manager, GCP Concord BI Infrastructure:** Google - GCP
 * **Technical Lead, Alphabet BI Infrastructure (Plx Team):** Google - Core Systems
